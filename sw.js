@@ -1,5 +1,5 @@
 // Naia Voucher Maker – offline shell. Bump VERSION when files change.
-const VERSION = "naia-voucher-v1";
+const VERSION = "naia-voucher-v2";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 const CDN = "https://cdnjs.cloudflare.com/";
 
